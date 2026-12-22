@@ -6,11 +6,12 @@
     <title>Карандаш ч/гр с/л Спорт HB | Канцтовары КР</title>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
     <style>
-        body { font-family: 'Nunito', sans-serif; margin: 0; background: #f4f7f6; }
+        body { font-family: 'Nunito', sans-serif; margin: 0; background: #f4f7f6; display: flex; flex-direction: column; min-height: 100vh; }
         .header { background: #1a1a2e; color: white; padding: 15px 40px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
         .header a { color: #FFD700; text-decoration: none; font-weight: 800; font-size: 16px; }
         .header .phone { color: white; background: #008080; padding: 8px 15px; border-radius: 8px; font-weight: 600; }
         
+        .main-wrapper { flex-grow: 1; }
         .container { max-width: 900px; margin: 50px auto; background: white; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); display: flex; gap: 40px; flex-wrap: wrap; }
         .img-box { width: 350px; flex-shrink: 0; text-align: center; background: #f9fbfb; border-radius: 16px; padding: 20px; display: flex; align-items: center; justify-content: center; }
         
@@ -21,12 +22,38 @@
         .info-row { margin-bottom: 15px; font-size: 15px; color: #555; }
         .info-row strong { color: #1a1a2e; }
         
-        .btn { background: #008080; color: white; border: none; padding: 16px 30px; border-radius: 12px; font-weight: 800; font-size: 18px; text-decoration: none; display: inline-block; transition: 0.3s; box-shadow: 0 6px 20px rgba(0, 128, 128, 0.3); margin-top: 20px; text-align: center; width: 100%; }
-        .btn:hover { background: #006666; transform: translateY(-2px); box-shadow: 0 8px 25px rgba(0, 128, 128, 0.4); }
+        .btn-group { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 25px; }
+        .btn { background: #008080; color: white; border: none; padding: 14px 20px; border-radius: 12px; font-weight: 800; font-size: 16px; text-decoration: none; display: inline-block; transition: 0.3s; text-align: center; flex-grow: 1; box-shadow: 0 6px 20px rgba(0, 128, 128, 0.2); }
+        .btn:hover { background: #006666; transform: translateY(-2px); }
+        .btn-vk { background: #0077FF; box-shadow: 0 6px 20px rgba(0, 119, 255, 0.2); }
+        .btn-vk:hover { background: #0055CC; }
+        .btn-max { background: #5c6bc0; box-shadow: 0 6px 20px rgba(92, 107, 192, 0.2); }
+        .btn-max:hover { background: #3f51b5; }
+        
+        /* Подвал */
+        .footer-wave { height: 40px; background: #1a1a2e; clip-path: polygon(100% 0, 0 100%, 100% 100%); margin-bottom: -1px; }
+        .footer { background: #1a1a2e; color: #bbb; padding: 40px 40px 20px; font-size: 14px; }
+        .footer-content { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; gap: 40px; flex-wrap: wrap; padding-bottom: 30px; border-bottom: 1px solid #333; }
+        .footer-col { flex: 1; min-width: 250px; }
+        .footer-logo { color: #FFD700; font-size: 22px; font-weight: 800; }
+        .footer-col h4 { color: white; margin-bottom: 15px; font-size: 16px; margin-top: 0; }
+        .footer-col p { margin: 8px 0; line-height: 1.6; font-size: 14px; }
+        .footer-col a { color: #aaa; text-decoration: none; transition: 0.2s; }
+        .footer-col a:hover { color: #FFD700; }
+        
+        .social-links { display: flex; gap: 10px; margin-top: 10px; }
+        .social-btn { display: inline-flex; align-items: center; justify-content: center; background: #0077FF; color: white !important; padding: 10px 20px; border-radius: 8px; text-decoration: none !important; font-weight: 800; font-size: 14px; transition: 0.3s; }
+        .social-btn:hover { background: #0055CC; transform: translateY(-2px); }
+        .social-btn.max { background: #5c6bc0; }
+        .social-btn.max:hover { background: #3f51b5; }
+        
+        .footer-bottom { max-width: 1200px; margin: 20px auto 0; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; color: #666; font-size: 13px; }
         
         @media (max-width: 768px) {
             .container { margin: 20px; padding: 25px; gap: 20px; }
             .img-box { width: 100%; }
+            .footer { padding: 30px 20px 20px; }
+            .footer-bottom { flex-direction: column; text-align: center; gap: 5px; }
         }
     </style>
 </head>
@@ -35,18 +62,58 @@
         <a href="../index.html">← Назад в каталог</a>
         <a href="tel:+79043117485" class="phone">📞 8 (904) 311-74-85</a>
     </div>
-    <div class="container">
-        <div class="img-box"><img src="https://a-5.group/upload/resize_cache/iblock/f83/450_450_140cd750bba9870f18aada2478b24840a/qog3nr6lsixw02o2je6r47u9utzdcbpq.jpg" style="max-width:100%;max-height:300px;object-fit:contain;"></div>
-        <div class="info-box">
-            <h1>Карандаш ч/гр с/л Спорт HB</h1>
-            <div class="price">15 ₽</div>
-            
-            <div class="info-row"><strong>Артикул:</strong> МС-6392/12</div>
-            <div class="info-row"><strong>Категория:</strong> ✏️ письменные принадлежности</div>
-            <div class="info-row"><strong>Наличие:</strong> Уточняйте у менеджера</div>
-            
-            <a href="tel:+79043117485" class="btn">📞 Позвонить: 8 (904) 311-74-85</a>
+    
+    <div class="main-wrapper">
+        <div class="container">
+            <div class="img-box"><img src="https://a-5.group/upload/resize_cache/iblock/f83/450_450_140cd750bba9870f18aada2478b24840a/qog3nr6lsixw02o2je6r47u9utzdcbpq.jpg" style="max-width:100%;max-height:300px;object-fit:contain;"></div>
+            <div class="info-box">
+                <h1>Карандаш ч/гр с/л Спорт HB</h1>
+                <div class="price">15 ₽</div>
+                
+                <div class="info-row"><strong>Артикул:</strong> МС-6392/12</div>
+                <div class="info-row"><strong>Категория:</strong> ✏️ письменные принадлежности</div>
+                <div class="info-row"><strong>Наличие:</strong> Уточняйте у менеджера</div>
+                
+                <div class="btn-group">
+                    <a href="tel:+79043117485" class="btn">📞 Позвонить</a>
+                    <a href="https://vk.com/officeprint18" target="_blank" class="btn btn-vk">Написать в ВК</a>
+                </div>
+            </div>
         </div>
     </div>
+    
+    
+    <div class="footer-wave"></div>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-col">
+                <div class="footer-logo">📚 Канцтовары КР</div>
+                <p style="color:#888; margin-top:15px; font-size:13px;">Информация на сайте носит справочный характер. Пожалуйста, уточняйте актуальные цены и наличие товара у наших менеджеров.</p>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Наши контакты</h4>
+                <p>📍 г. Ижевск, ул. Воровского, 147</p>
+                <p>📞 <a href="tel:+79043117485">8 (904) 311-74-85</a></p>
+                <p>✉️ <a href="mailto:print_izh@mail.ru">print_izh@mail.ru</a></p>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Мы в соцсетях</h4>
+                <div class="social-links">
+                    <a href="https://vk.ru/officeprint18" target="_blank" class="social-btn">ВКонтакте</a>
+                </div>
+                <div style="margin-top: 15px; font-size: 13px; color: #888;">
+                    Режим работы: пн-пт с 10:00 до 19:00
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <span>© 2026 Канцтовары КР. Все права защищены.</span>
+            <span>Сделано с ❤️ для жителей Ижевска</span>
+        </div>
+    </footer>
+    
 </body>
 </html>
